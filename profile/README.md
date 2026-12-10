@@ -54,9 +54,3 @@ Everia bosses have their own models and attacks. The roster includes Frost Wrait
 Found a bug in EveriaLeaf or have an optimization patch? Open an issue or pull request on that repo. For larger changes, describe the plan in an issue first so we can talk it through before you write code.
 
 <br>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Everia-MC/.github/main/profile/assets/icons/web.svg" width="16" height="16" align="absmiddle">&nbsp; <a href="https://everiamc.com">everiamc.com</a>
-</p>
-
-<sub>Icons from <a href="https://game-icons.net">game-icons.net</a> by Lorc, Delapouite and Skoll, licensed under <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a> and recolored. Banner set in <a href="https://fonts.google.com/specimen/Cinzel">Cinzel</a> and <a href="https://fonts.google.com/specimen/IBM+Plex+Mono">IBM Plex Mono</a> (SIL OFL 1.1).</sub>
