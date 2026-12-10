@@ -1,0 +1,21 @@
+{
+    "emblem":  "lorc/crossed-swords",
+    "about":  "lorc/scroll-unfurled",
+    "repo":  "lorc/locked-chest",
+    "features":  "lorc/crossed-swords",
+    "boss":  "lorc/daemon-skull",
+    "stack":  "lorc/cog",
+    "contribute":  "lorc/quill-ink",
+    "vein":  "lorc/mining",
+    "tree":  "lorc/wood-axe",
+    "replant":  "lorc/sprout",
+    "mobcatch":  "delapouite/lasso",
+    "events":  "lorc/lightning-storm",
+    "merchant":  "lorc/swap-bag",
+    "rank":  "skoll/rank-3",
+    "afk":  "lorc/sands-of-time",
+    "booster":  "delapouite/upgrade",
+    "redeem":  "lorc/key",
+    "chatgames":  "delapouite/rolling-dices",
+    "web":  "lorc/world"
+}
